@@ -1,0 +1,1 @@
+SUPPORTED_MENTION_PLATFORMS = ["Google News", "X"]
